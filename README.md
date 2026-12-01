@@ -13,7 +13,7 @@ Main entry point for ResilientCore.
 
 from core.resilience import ResilienceEngine
 from core.innovation import InnovationLab
-from core.performance import Performan
+from core.performance import Performance
 
 
 def run():
