@@ -11,7 +11,7 @@
 Main entry point for ResilientCore.
 """
 
-from core.resilience import 
+from core.resilience import Resil
 from core.innovation import InnovationLab
 from core.performance import PerformanceEngine
 
